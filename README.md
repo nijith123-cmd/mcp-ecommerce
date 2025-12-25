@@ -1,0 +1,2 @@
+# mcp-ecommerce
+MCP project
